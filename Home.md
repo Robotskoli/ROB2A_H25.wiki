@@ -3,5 +3,5 @@
 Áfangin er STEM áfangi
 - S er fyrir Science
 - T er fyrir Technology
-E er fyrir Engineering
-M er fyrir Math
+- E er fyrir Engineering
+- M er fyrir Math
