@@ -3,7 +3,7 @@
 
 **1.hluti Hlaða (repo) 20 stig af 100**
 
-Búið til hlöðu í git (repository) gefið því nafnið Rob2 ath að hver nemandi hefur sitt repository. Gerið mig að collaborator (eirben) og hafið private.
+Búið til hlöðu í git (repository) gefið því nafnið Rob ath að hver nemandi hefur sitt repository. Gerið mig að collaborator (eirben) og hafið private.
 Öll verkefni kóði, myndband og sauðakóði á að vera þar og slóð skilað á innu fyrir hvert verkefni. Nemedur kóða hver fyrir sig en eiga samstarf og mega velja sameiginlegan kóða til að skila. Búið til möppur verkefni1.....verkefni5 og lokaverkefni í repo . Í verkefni1 möppu er kóði, myndband eða krækja í myndband flæðirit og sauðakóði á við allar möppur.
 
 **2.hluti suiside 30 stig af 100**
@@ -33,11 +33,8 @@ Vægi þátta:
 Forritið robot þannig að hann leysi þraut sem er á mynd fyrir neðan.
 Nýtið ykkur Drivetrain.turnfor() og Drivetrain.drivefor() til að leysa þessa þraut
 Nýtið ykkur sömu dæmi og í 1.hluta.
-Gerið sauðakóða sem textaskjal með C kóðanum og flæðirit áður en þið forritið og skilið í Innu
-Gerið flæðiritið í [Draw.io](http://draw.io) þegar búið farið í  File-export as - image
+Gerið sauðakóða í repóinu ykka áður en þið forritið og skilið slóð í Innu
 Skilið vido af vélmenni leysa allar þrautinar setjið á YouTube og eða geymið í ykkar repository og skilið slóð á videóið í Innu.
 ATH! vélmennið verður að vera innan við 150 cm +-20cm frá upphafsstað í loka stöðu annars dregst 1 heill frá
-
-*Þannig að ef þið eruð með allt upp á 10 en eruð í báðum þrautum utan marka þá fáið þið 8*
 
 ![Mynd af verkefni 1 3.hluti c](https://github.com/eirben/rob2a/blob/master/verkefni2/verkefni2.png).
