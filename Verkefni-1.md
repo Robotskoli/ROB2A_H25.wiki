@@ -14,6 +14,12 @@ Búið til hlöðu í git (repository) gefið því nafnið Rob ath að hver nem
 
 **2.hluti suiside 30 stig af 100**
 
+***Uppsetning á umhverfi***
+
+Fylgið þessum leiðbeiningum, gert er ráðfyrir að þið hafið VS code.
+
+[Leiðbeiningar](https://kb.vex.com/hc/en-us/categories/360002333191-V5)
+
 Vægi þátta:
 1. Kóði 10 stig
 - Fjöldi lína (hafa fáar), breytu og falla heiti (hafa lýsandi) taka út ónotaðan kóða.
