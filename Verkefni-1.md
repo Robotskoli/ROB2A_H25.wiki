@@ -1,6 +1,11 @@
 
 **Færslur og snúningar,  vægi 15% af loka einkunn**
 
+**Lesefni**
+
+- https://api.vex.com/v5/home/cpp/Motor.html
+- https://api.vex.com/v5/home/cpp/Drivetrain.html
+
 **1.hluti Hlaða (repo) 20 stig af 100**
 
 Búið til hlöðu í git (repository) gefið því nafnið Rob ath að hver nemandi hefur sitt repository. Gerið mig að collaborator (eirben) og hafið private.
