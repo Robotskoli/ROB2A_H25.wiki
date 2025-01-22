@@ -1,4 +1,7 @@
 **Sonar og lightsensor vægi 15% af loka einkunn**
+
+Munið að hafa alltaf rúðustrikaða verkefnabók þar sem þið byrjið á að teikna þrautina (vandamálið) til að gera ykkur grein fyrir því, takið síðan mynd og setjið á git í viðeigandi verkefnamöppu. Gerið síðan sauðakóða þ.e lýsingu á því hvernig þið leysið það.
+
 ## Keyra án þess að rekast á 50 stig
 
 Lesið allt i Lesefni áður en þið hefjið verkefnið
