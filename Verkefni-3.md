@@ -22,6 +22,7 @@ Gerið flæðiritið í http://draw.io þegar búið farið í  File-export as -
 Skilið video af vélmenni leysa allar þrautinar setjið á YouTube og skilið slóð á videóið í Innu
 Skilið sauðakóða og eða flæðiriti https://www.draw.io/
 Skoðið vel: **File - Open Turtorial - Device Setup-Sensors**
+Nýtið ykkur líka dæmi í vex C++ Detecting Distances
 
 ## Finna lit hlutar og tengja vision við farsíma 20 stig
 
