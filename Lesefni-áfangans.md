@@ -24,4 +24,7 @@ Prófað verður úr þessu efni með skriflegu prófi, nemendur eiga koma með 
 ### Tíðnissvið fjarstýringa
 [Rafsegulrófið](https://github.com/Robotskoli/ROB2A_H22/wiki/T%C3%AD%C3%B0nisvi%C3%B0-fjarst%C3%BDringa)
 
+### Vinnulag / Vísindaleg aðferð
+[Vísindaleg aðferð](https://github.com/Robotskoli/ROB2A_V25/blob/main/vinnulag.md)
+
 
