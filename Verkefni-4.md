@@ -10,7 +10,7 @@ Lesefni:
 
 Vægi þátta:
 1. Kóði 40 stig
-1. Flæðirit og sauðakóði 20 stig
+1. Flæðirit og eða sauðakóða 20 stig
 1. Virkni (myndband) 40 stig
 
 Róbot á að fylgja línu sem er sett á golfið.
