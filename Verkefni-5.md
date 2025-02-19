@@ -20,7 +20,8 @@ Kóði til að styðjast við
 - ef teningur er grænn þá á hann að fara í hnit (0,-1000)
 
 Ath þið þurfið að nota arm og kló til að lyfta og færa tenig á milli staða, þið megið styðja við tening meðan verið er að lyfta
-endurtakið þetta 3.sinnum með breytri röð lita í upphafi.
+endurtakið þetta 3.sinnum með breytri röð lita í upphafi. Þar sem kló er frekar lítil miðað við kubb þá megið þið hjálpa vélmenni
+að grípa kubb :-)
 ***Munið að gera sudocode eða lýsingu á því sem þið gerið og í hvaða röð.***
 
 
