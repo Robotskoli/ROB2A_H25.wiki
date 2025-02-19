@@ -19,3 +19,16 @@ Lesefnið er hér fyrir próf:
 1. [Sónar](https://kb.vex.com/hc/en-us/articles/360038608771-Using-the-V5-3-Wire-UltraSonic-Range-Finder)
 1. [Rofi](https://kb.vex.com/hc/en-us/articles/360038026831-Using-the-V5-3-Wire-Bumper-Switch-v2-Limit-Switch)
 1. [Potentiometer](https://kb.vex.com/hc/en-us/articles/360039090591-Using-the-V5-3-Wire-Potentiometer)
+
+### Vísindaleg afðerð.
+1. Skilgreinið verkefnið / vandamálið /þrautina
+> Gera lýsingu og eða teikna mynd af verkefninu
+1. Finna mögulegar lausnir (hugflæði/brainstorm) skráið þær niður og veljið bestu mögulegu lausn.
+1. Skráið niður alla útreikninga og teikningar af lausn
+1. Skrá allar auðlindir þ.e mótora og skynjara sem þarf (taka mynd af vélmenni)
+1. Gerið sudo code og flæðirit
+1. Skráið niður öll föll og aðgerðir sem þarf.
+1. Kóða og prófa föll og aðgerðir hverja fyrir sig
+1. Kóða og prófa vélmennið með öllu.
+1. Klára skýrslu með öllu ofangreindu og myndband
+
