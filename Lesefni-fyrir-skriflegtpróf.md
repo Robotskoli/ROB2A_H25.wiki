@@ -6,7 +6,7 @@ Verkefnið er próf sem þið takið (skriflegt), tími áætlaður er 1 vika þ
 1. Krafta sem verka á vélmenni
 
 Mætið í alla tíma með skriffæri (rúðustrikuð blöð og blýant), takið niður glósur (innlögn kennara) og reiknið dæmi sem kennari gefur
-á töflu.  Þið megið nýta ykkur glósunar í prófi sem gildir 15%.
+á töflu.  Þið megið nýta ykkur glósunar í prófi sem gildir 35%.
 
 Lesefnið er hér fyrir próf:
 1. [DC Vex mótor](https://kb.vex.com/hc/en-us/articles/360035591332-V5-Motor-Overview)
