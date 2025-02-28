@@ -9,6 +9,7 @@ Mætið í alla tíma með skriffæri (rúðustrikuð blöð og blýant), takið
 á töflu.  Þið megið nýta ykkur glósunar í prófi sem gildir 35%.
 
 Lesefnið er hér fyrir próf:
+1. [Brain](https://kb.vex.com/hc/en-us/articles/360035953631-V5-Robot-Brain-Overview)
 1. [DC Vex mótor](https://kb.vex.com/hc/en-us/articles/360035591332-V5-Motor-Overview)
 1. [Gírar og hlutföll](https://kb.vex.com/hc/en-us/articles/360035590932-Using-Gear-Ratios-with-the-V5-Motor)
 1. Krafta sem verka á vélmenni, efni frá kennara (glósur)
