@@ -40,6 +40,12 @@ Vægi þátta:
 1. Flæðirit og eða sauðakóði 5 stig
 1. Virkni (myndband) 25 stig
 
+Lesefni:
+* https://www.w3schools.com/cpp/cpp_arrays.asp
+* https://www.w3schools.com/cpp/cpp_list.asp
+* https://www.w3schools.com/cpp/cpp_vectors.asp
+* https://www.w3schools.com/cpp/cpp_deque.asp
+
 Forritið robot þannig að hann leysi þraut sem er á mynd fyrir neðan.
 Nýtið ykkur Drivetrain.turnfor() og Drivetrain.drivefor() til að leysa þessa þraut
 Nýtið ykkur sömu dæmi og í 1.hluta.
