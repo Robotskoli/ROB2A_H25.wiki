@@ -29,6 +29,7 @@ Nýtið ykkur líka dæmi í vex C++ Detecting Distances
 Lesið allt í lesefni áður en þið hefjið verkefni.
 
 Lesefni
+- [AI vision](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=ai-vision-sensor)
 - [Uppsetning og tenging á VisionSensor](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device)
 - [Festing á VisionSensor](https://kb.vex.com/hc/en-us/articles/360035954031-Mounting-and-Wiring-the-V5-Vision-Sensor)
 - [Stillingar á VisionSensor](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
