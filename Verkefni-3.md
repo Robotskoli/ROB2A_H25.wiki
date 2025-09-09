@@ -26,7 +26,7 @@ Nýtið ykkur líka dæmi í vex C++ Detecting Distances
 
 ## Finna lit hlutar og tengja vision við farsíma 20 stig
 
-### krækja í vefútgáfu afv5 til að stilla AI vision https://codev5.vex.com/
+### krækja í vefútgáfu af Vex V5 til að stilla AI vision https://codev5.vex.com/
 
 Lesið allt í lesefni áður en þið hefjið verkefni.
 
