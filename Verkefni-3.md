@@ -29,6 +29,7 @@ Nýtið ykkur líka dæmi í vex C++ Detecting Distances
 ### krækja í vefútgáfu af Vex V5 til að stilla AI vision https://codev5.vex.com/
 
 Lesið allt í lesefni áður en þið hefjið verkefni.
+Ath að AI Vision tengist ekki síma með wifi ef þið eruð með AI Vision fylgið og lesið leiðbeiningar um AI vision í lesefni.
 
 Lesefni
 - [AI vision](https://kb.vex.com/hc/en-us/categories/360002333191-V5?sc=ai-vision-sensor)
