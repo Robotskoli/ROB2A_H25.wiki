@@ -27,6 +27,7 @@ Nýtið ykkur líka dæmi í vex C++ Detecting Distances
 ## Finna lit hlutar og tengja vision við farsíma 20 stig
 
 ### krækja í vefútgáfu af Vex V5 til að stilla AI vision https://codev5.vex.com/
+#### Ef myndavél virkar ekki prófið þá að sækja þennan rekil https://kb.vex.com/hc/en-us/articles/29372657581972-Installing-the-VEX-Drivers-Installer-for-VEX-V5
 
 Lesið allt í lesefni áður en þið hefjið verkefni.
 Ath að AI Vision tengist ekki síma með wifi ef þið eruð með AI Vision fylgið og lesið leiðbeiningar um AI vision í lesefni.
