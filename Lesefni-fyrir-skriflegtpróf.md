@@ -33,3 +33,41 @@ Lesefnið er hér fyrir próf:
 1. Kóða og prófa vélmennið með öllu.
 1. Klára skýrslu með öllu ofangreindu og myndband
 
+#### Brain samantekt
+1. Prentar á skjá uppl um stöðu og gildi skynjara
+1. Teiknar á skjá hluti t.d kassa og hringi
+1. Tengingar Rj10 smartport (4 vírar) 21 stk fyrir mótora og skynjara ,  8 þriggja víra tengi fyrir skynjara o.fl t.d led
+1. Sýnir upplýsingar um mótora án forritunar þ.e afl , tork og orkunotkun
+1. Er með tengi fyrir sd kort sem hægt er að skrifa í uppl. frá skynjurum (Nota svo Ai til að greina innihald)
+
+#### Mótor samantekt
+1. Afl 11wött
+1. Gírhlutföll eru 36:1  100rpm, 18:1 200 rpm og 6:1 1600 rmp (rpm) snúningar á mínútu
+1. Er með varnir gegn álagi
+1. gefur uppl. um hita á mótor, straum, afl, tork og fj snúninga
+
+#### Vision
+1. Skynjað hluti
+1. Tekið mynd af hlut
+1. Talið fjölda hluta
+1. mælt hæð,breidd miðju x (lárétt) miðju y (lóðrétt) og stefnu í hlut (angle)
+1. Tengist wifi
+1. getur greint 7 liti
+1. 2,3 eða 4 litasamsetningar af 7 litum
+
+#### Optical sensor
+1. Skynjar birtu, liti og fjarlægð
+
+#### Distance sensor
+1. Skynjar fjarlægð
+1. Skynjar stærð afstætt þ.e lítill, meðal og stór hlutur
+
+#### Inertial sensor (Hröðun og gíro)
+1. Skynjar hröðun í x,y og z ás 
+
+#### Rotational sensor
+1. Skynjar fjölda snúninga
+
+#### 
+
+
