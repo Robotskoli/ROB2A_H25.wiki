@@ -68,6 +68,33 @@ Lesefnið er hér fyrir próf:
 #### Rotational sensor
 1. Skynjar fjölda snúninga
 
+#### Line sensor
+1. Skynjar infrarautt ljós
+1. Sendir frá sér infrarauttljós og les endurvarpið
+1. Ljóst yfirborð endurkastar meira en dökkt þannig þekkir hann mun á dökkri línu og ljósuyfirborði
+
+#### light sensor
+1. Skynjar ljósmagn (photo resistor)
+1. Því meira ljósmagn því meiri viðnám og minni spenna 
+1. Er analog þ.e les spennu 0 til 5V  spennu er breytt í %
+1. Setja þarf þröskuld svo skynjarinn þekki mun á ljósu og dökku í því umhverfi sem hann er, finna minnsta ljósmagn og hæsta leggja saman og deila með 2
+
+#### Sónar (rangeFinder)
+1. Skynjar vegalengd
+1. Sendir frá sér hátíðni hljóð og tekur tíman sem það tekur að fá endurkast , þekkir hljóðhraða 343m/s margfaldar það með tímanum
+sem það tekur að fá endurkast deilt með 2
+
+#### rofar (pushbutton)
+1. skynjar on og off 1,0 eða true,false
+1. Notað til að byrja eða stoppa líka t.d sem neyðarrofi
+1. Nota til að skynja t.d árekstur eða snertingu
+
+#### Potentiometer (stillanlegt viðnám)
+1. notað til að skynja stöðu á t.d armi
+1. virkni er 0 til 265 °
+
 #### 
+
+
 
 
