@@ -8,9 +8,6 @@ Sýnið kennara að allt virkar
 Búð til ykkar eigin braut þ.e leið sem vélmenni fer með hjálp GPS
 Kóði til að styðjast við
 1. Drive to location (GPS þekkt byrjunarstaða)
-1. Drive to location (breytileg byrjubarstaða eða óþekkt)
-1. Drive to location (nota tangent eða hornaföll, óþekkt byrjunarstaða)
-1. Drive to location (Þekkt byrjunarstaða keyrir fyrst eftir x ás svo y ás)
 
 ### 3.hluti 25 stig
 Þrír teningar(kubbar)með mismunandi liti (random) eru settir niður á brautina á eftirfarandi hnit
